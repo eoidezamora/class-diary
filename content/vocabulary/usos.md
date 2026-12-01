@@ -13,4 +13,8 @@ Para decir para qué sirve algo: ***It's for*** + verbo en *-ing* (*It's for cut
 | <span class="ico">🥕</span> *wash* · *clean* | /wɒʃ/ · /kliːn/ | lavar · limpiar |
 | <span class="ico">📎</span> *join* · *put together* | /dʒɔɪn/ · /pʊt təˈɡeðə/ | unir · juntar |
 | <span class="ico">🪡</span> *sew* | /səʊ/ | coser (rima con *no*) |
-| <span class="ico">🥾</span> *walk* | /wɔːk/ | andar (la *l* no suena) |
+| <span class="ico">🥾</span> *walk* · *hiking boots are for walking* | /wɔːk/ · /ˈhaɪkɪŋ buːts/ | andar (la *l* no suena) · las botas de montaña son para andar |
+| <span class="ico">🌧️</span> *wellies* · *for the rain* | /ˈweliz/ | katiuskas · para la lluvia |
+| <span class="ico">🐎</span> *ride a horse* · *riding boots* | /raɪd ə hɔːs/ | montar a caballo · botas de montar |
+| <span class="ico">💃</span> *dance at a party* | /dɑːns ət ə ˈpɑːti/ | bailar en una fiesta |
+| <span class="ico">🚜</span> *work on a farm* | /wɜːk ɒn ə fɑːm/ | trabajar en una granja |
