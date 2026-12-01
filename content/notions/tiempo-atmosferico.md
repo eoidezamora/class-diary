@@ -8,7 +8,7 @@ El sujeto *it* es obligatorio: nunca <s>*Is raining*</s>. Y si hablamos de varia
 
 ### 2. Verbo en *-ing* o adjetivo en *-y*
 
-*It's **raining*** (está lloviendo, ahora mismo) o *It's **rainy*** (está lluvioso). Igual con *snowing / snowy*. El resto son adjetivos: *sunny, cloudy, foggy, windy, stormy*.
+*It's **raining*** (está lloviendo, ahora mismo) o *It's **rainy*** (está de agua). Igual con *snowing* (está nevando) / *snowy* (está de nieve). El resto son adjetivos: *sunny, cloudy, foggy, windy, stormy*.
 
 ### 3. Cielo y temperatura
 
@@ -16,6 +16,6 @@ Son dos cosas distintas, así que se pueden combinar: *It's sunny **and** cold.*
 
 ### 4. ¿Hace o está?
 
-En español, «**hace** calor / frío» (con nombre) pero «**está** lluvioso» (con adjetivo). En inglés todo va con ***It's*** + adjetivo: *It's hot, It's cold, It's rainy.* Nunca <s>*It makes cold*</s>.
+En español, «**hace** calor / frío» (con nombre) pero «**está** nublado, está de agua». En inglés todo va con ***It's*** + adjetivo: *It's hot, It's cold, It's rainy.* Nunca <s>*It makes cold*</s>.
 
 **En resumen:** *What's the weather like?* → *It's…* (hoy) / *It was…* (ayer); *-ing* para lo que está pasando y *-y* para describir; y nunca «hace» con *make*.

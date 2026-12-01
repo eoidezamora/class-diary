@@ -4,8 +4,8 @@
 | <span class="ico">❓</span> *What's the weather like?* | /wɒts ðə ˈweðə laɪk/ | ¿qué tiempo hace? |
 | <span class="ico">☀️</span> *sunny* | /ˈsʌni/ | soleado |
 | <span class="ico">☁️</span> *cloudy* | /ˈklaʊdi/ | nublado |
-| <span class="ico">🌧️</span> *rainy* · *It's raining* | /ˈreɪni/ · /ɪts ˈreɪnɪŋ/ | lluvioso · está lloviendo |
-| <span class="ico">🌨️</span> *snowy* · *It's snowing* | /ˈsnəʊi/ · /ɪts ˈsnəʊɪŋ/ | nevado · está nevando |
+| <span class="ico">🌧️</span> *rainy* · *It's raining* | /ˈreɪni/ · /ɪts ˈreɪnɪŋ/ | está de agua · está lloviendo |
+| <span class="ico">🌨️</span> *snowy* · *It's snowing* | /ˈsnəʊi/ · /ɪts ˈsnəʊɪŋ/ | está de nieve · está nevando |
 | <span class="ico">🌫️</span> *foggy* | /ˈfɒɡi/ | con niebla |
 | <span class="ico">💨</span> *windy* | /ˈwɪndi/ | ventoso, hace viento |
 | <span class="ico">⛈️</span> *stormy* | /ˈstɔːmi/ | tormentoso |

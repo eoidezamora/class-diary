@@ -2,7 +2,7 @@ La terminación ***-ing*** se añade al verbo (*rain → raining, sit → sittin
 
 ### 1. Lo que está pasando ahora: *It's raining*
 
-*be* + *-ing* = «estar + -ando / -iendo»: *It's **raining**.* (está lloviendo) · *It's **snowing**.* Compáralo con el adjetivo: *It's rainy* (está lluvioso).
+*be* + *-ing* = «estar + -ando / -iendo»: *It's **raining**.* (está lloviendo) · *It's **snowing**.* Compáralo con el adjetivo: *It's rainy* (está de agua).
 
 ### 2. Lo que estaba pasando: *I was sitting*
 
