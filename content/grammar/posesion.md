@@ -28,4 +28,8 @@ Con las cosas pasa algo parecido: ***it's*** es *it is*, e ***its*** (sin apóst
 
 El *'s* sirve para cosas (*Ana's bag*) y también para relaciones entre personas: *Ana's teacher*, *Juan's father*. Para responder sin repetir, usamos *mine* (mío) y *yours* (tuyo): *Is this your key? – Yes, it's mine.* · *Are these yours?*
 
+### 6. *at Ana's*: en casa de
+
+Con *at* y el *'s* del dueño, no hace falta decir *house*: *I was **at my friend's*** (en casa de mi amiga) · *at Ana's* · *at my mum's*.
+
 **En resumen:** *his* (de él) y *her* (de ella); dueño + *'s* + cosa; *Whose?* para preguntar; y *its* sin apóstrofo para «su» de una cosa.
