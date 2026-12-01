@@ -98,6 +98,11 @@
         16,
         "Respuestas cortas: was / were",
         "was-were"
+      ],
+      [
+        16,
+        "Where were you last night?",
+        "where-were-you-last-night"
       ]
     ],
     "interactive": [
@@ -340,6 +345,11 @@
         16,
         "for + -ing",
         "what-s-it-for"
+      ],
+      [
+        16,
+        "I was sleeping",
+        "where-were-you-last-night"
       ]
     ]
   }
