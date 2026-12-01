@@ -35,4 +35,8 @@ Para preguntar ponemos *be* delante del demostrativo. En la respuesta ya no repe
 
 El orden es siempre ***be* + demostrativo + nombre**: *Is this a pen?*, nunca <s>*Is a pen this?*</s>
 
+### Al teléfono
+
+Al teléfono, en inglés británico, *this* es uno mismo y *that*, la otra persona: ***This is** Laura. **Is that** Ana?* Nunca <s>*I am Laura*</s>.
+
 **En resumen:** *this/these* para lo cercano, *that/those* para lo lejano; singular con *is*, plural con *are*; y en la respuesta, *it* o *they*.

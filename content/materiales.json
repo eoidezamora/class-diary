@@ -1,12 +1,22 @@
 [
   {
+    "code": "Weather",
+    "title": "What's the weather like? · be now and yesterday",
+    "topic": "El tiempo: cielo y temperatura, is / was, respuestas cortas, listening (con guion), escribir y small talk",
+    "file": "materiales/Weather_be_present_past_A2.pdf",
+    "sessions": [
+      16
+    ]
+  },
+  {
     "code": "W12",
     "title": "What's this? What's it for?",
     "topic": "Objetos de clase y personales, be: preguntas, this / that / these / those (Grammar point), describir objetos, for + -ing",
     "file": "materiales/W12_Whats_this_A2.pdf",
     "sessions": [
       14,
-      15
+      15,
+      16
     ]
   },
   {

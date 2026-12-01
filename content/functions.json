@@ -48,6 +48,16 @@
         "What's her…?",
         "preguntar-por-otra"
       ]
+    ],
+    "interactive": [
+      {
+        "title": "W6 Celebrity check-in",
+        "url": "https://claude.ai/artifact/Tut7j4WycBUePkq9r6R1Sf"
+      },
+      {
+        "title": "His or Her?",
+        "url": "https://claude.ai/artifact/DkjK17enrvNV8nGb1K8TM8"
+      }
     ]
   },
   {
@@ -71,6 +81,12 @@
         "Deletrear un email",
         "como-se-deletrea"
       ]
+    ],
+    "interactive": [
+      {
+        "title": "W6 Celebrity check-in",
+        "url": "https://claude.ai/artifact/Tut7j4WycBUePkq9r6R1Sf"
+      }
     ]
   },
   {
@@ -111,6 +127,19 @@
         12,
         "Confirmar, corregir y pedir repetición",
         "confirmar-corregir"
+      ]
+    ]
+  },
+  {
+    "id": "telefono",
+    "title": "Hablar por teléfono y por el portero",
+    "en": "On the phone and the entryphone",
+    "desc": "Who is it?, Is that Ana?, This is Laura, y cómo contestar si alguien está o no.",
+    "refs": [
+      [
+        16,
+        "Who is it? Is that Ana?",
+        "al-telefono"
       ]
     ]
   },
@@ -162,6 +191,11 @@
         15,
         "What's it like?",
         "what-s-it-like"
+      ],
+      [
+        16,
+        "What's it for?",
+        "what-s-it-for"
       ]
     ]
   },

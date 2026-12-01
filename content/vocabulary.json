@@ -161,6 +161,30 @@
     ]
   },
   {
+    "id": "tiempo",
+    "title": "El tiempo",
+    "en": "The weather",
+    "desc": "El cielo, la temperatura y las palabras para hablar del tiempo, con pronunciación británica.",
+    "refs": [
+      [
+        16,
+        "What's the weather like?",
+        "what-s-the-weather-like"
+      ],
+      [
+        16,
+        "El final -ture",
+        "say-it"
+      ]
+    ],
+    "interactive": [
+      {
+        "title": "Weather Now and Yesterday",
+        "url": "https://claude.ai/artifact/TDHqeJQsVKSNVxEayQk6cq"
+      }
+    ]
+  },
+  {
     "id": "objetos",
     "title": "Objetos de clase y personales",
     "en": "Classroom and personal objects",
@@ -211,6 +235,19 @@
         15,
         "What's it like?",
         "what-s-it-like"
+      ]
+    ]
+  },
+  {
+    "id": "usos",
+    "title": "Para qué sirve: verbos",
+    "en": "What's it for? Action verbs",
+    "desc": "cut, open, knead, whisk, strain, sew… para decir para qué sirven las cosas.",
+    "refs": [
+      [
+        16,
+        "What's it for?",
+        "what-s-it-for"
       ]
     ]
   },

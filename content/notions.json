@@ -50,6 +50,12 @@
         "Cómo se leen los años",
         "como-se-leen"
       ]
+    ],
+    "interactive": [
+      {
+        "title": "W6 Celebrity check-in",
+        "url": "https://claude.ai/artifact/Tut7j4WycBUePkq9r6R1Sf"
+      }
     ]
   },
   {
@@ -130,7 +136,7 @@
     "id": "tiempo",
     "title": "Tiempo: días, fechas y años",
     "en": "Time: days, dates and years",
-    "desc": "Días de la semana, meses, ordinales para las fechas, cómo se leen los años, in / on.",
+    "desc": "Días de la semana, meses, ordinales para las fechas, cómo se leen los años, in / on y expresiones de pasado.",
     "refs": [
       [
         10,
@@ -151,7 +157,36 @@
         13,
         "Cómo se leen los años",
         "como-se-leen"
+      ],
+      [
+        16,
+        "last night, yesterday, in 2005",
+        "what-were-you-doing"
       ]
+    ]
+  },
+  {
+    "id": "tiempo-atmosferico",
+    "title": "El tiempo que hace",
+    "en": "The weather",
+    "desc": "What's the weather like?, It's + adjetivo, -ing o -y, la temperatura, hoy y ayer.",
+    "refs": [
+      [
+        16,
+        "What's the weather like?",
+        "what-s-the-weather-like"
+      ],
+      [
+        16,
+        "Hoy y ayer: is / was",
+        "was-were"
+      ]
+    ],
+    "interactive": [
+      {
+        "title": "Weather Now and Yesterday",
+        "url": "https://claude.ai/artifact/TDHqeJQsVKSNVxEayQk6cq"
+      }
     ]
   },
   {
@@ -189,7 +224,7 @@
     "id": "finalidad",
     "title": "Finalidad y causa",
     "en": "Purpose and reason",
-    "desc": "to + verbo, for + nombre, because + oración.",
+    "desc": "to + verbo, for + nombre, for + -ing (para qué sirve algo), because + oración.",
     "refs": [
       [
         1,
@@ -200,6 +235,11 @@
         2,
         "to, for, because",
         "para-explicar"
+      ],
+      [
+        16,
+        "What's it for? for + -ing",
+        "what-s-it-for"
       ]
     ]
   },
@@ -231,6 +271,19 @@
         15,
         "El orden de los adjetivos",
         "el-orden-de-los-adjetivos"
+      ]
+    ]
+  },
+  {
+    "id": "posicion",
+    "title": "Posición y movimiento",
+    "en": "Position and movement",
+    "desc": "sit / stand (cómo estás) y sit down / stand up (el cambio).",
+    "refs": [
+      [
+        16,
+        "sitting o sitting down",
+        "what-were-you-doing"
       ]
     ]
   }

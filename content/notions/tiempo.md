@@ -33,4 +33,10 @@ Por último, la preposición depende de lo concreta que sea la fecha: ***in*** p
 
 > *I was born <b>in</b> 1995, <b>on</b> the 15th of April.*
 
-**En resumen:** mayúscula en días y meses, *on the… of…* para las fechas, años de dos en dos, y *in* para meses y años, *on* para días.
+### 5. Expresiones de pasado
+
+Para situar algo en el pasado: ***last night*** (anoche), ***yesterday*** (ayer) e ***in*** + año (*in 2005*). Van sin artículo ni preposición: nunca <s>*the last night*</s> ni <s>*in yesterday*</s>.
+
+> *I was at home <b>last night</b>.* · *It was sunny <b>yesterday</b>.* · *I was in London <b>in 2005</b>.*
+
+**En resumen:** mayúscula en días y meses, *on the… of…* para las fechas, años de dos en dos, y *in* para meses y años, *on* para días; y *last night, yesterday* sin preposición.

@@ -77,7 +77,7 @@
     "id": "was-were",
     "title": "Pasado de be: was / were",
     "en": "Past of be",
-    "desc": "I was born in…, Where were you born?, wasn't / weren't.",
+    "desc": "Las formas, I was born, wasn't / weren't y las respuestas cortas.",
     "refs": [
       [
         10,
@@ -93,7 +93,18 @@
         14,
         "When was she born?",
         "preguntar-por-otra"
+      ],
+      [
+        16,
+        "Respuestas cortas: was / were",
+        "was-were"
       ]
+    ],
+    "interactive": [
+      {
+        "title": "Weather Now and Yesterday",
+        "url": "https://claude.ai/artifact/TDHqeJQsVKSNVxEayQk6cq"
+      }
     ]
   },
   {
@@ -116,6 +127,11 @@
         15,
         "Is this / Are these your…?",
         "whose-is-this"
+      ],
+      [
+        16,
+        "Al teléfono: this is / is that",
+        "al-telefono"
       ]
     ]
   },
@@ -221,9 +237,9 @@
   },
   {
     "id": "posesion",
-    "title": "Posesión: 's y whose",
-    "en": "Possessive 's and whose",
-    "desc": "Álvaro's book, Whose is it?, it's o its.",
+    "title": "Posesión: my, his, her, 's y whose",
+    "en": "Possessive adjectives, 's and whose",
+    "desc": "my, your, his, her…, Álvaro's book, Whose is it?, it's o its.",
     "refs": [
       [
         3,
@@ -240,6 +256,12 @@
         "Whose is this? It's Ana's.",
         "whose-is-this"
       ]
+    ],
+    "interactive": [
+      {
+        "title": "His or Her?",
+        "url": "https://claude.ai/artifact/DkjK17enrvNV8nGb1K8TM8"
+      }
     ]
   },
   {
@@ -272,14 +294,42 @@
   },
   {
     "id": "finalidad",
-    "title": "to, for, because",
+    "title": "to, for, because y for + -ing",
     "en": "Purpose and reason",
-    "desc": "to + verbo, for + nombre, because + oración.",
+    "desc": "to + verbo, for + nombre, for + -ing, because + oración.",
     "refs": [
       [
         2,
         "to, for, because",
         "para-explicar"
+      ],
+      [
+        16,
+        "for + -ing",
+        "what-s-it-for"
+      ]
+    ]
+  },
+  {
+    "id": "ing",
+    "title": "La forma -ing",
+    "en": "The -ing form",
+    "desc": "It's raining (ahora), I was sitting (entonces) y for cutting (para qué sirve).",
+    "refs": [
+      [
+        16,
+        "It's raining, it's rainy",
+        "what-s-the-weather-like"
+      ],
+      [
+        16,
+        "I was sitting",
+        "what-were-you-doing"
+      ],
+      [
+        16,
+        "for + -ing",
+        "what-s-it-for"
       ]
     ]
   }

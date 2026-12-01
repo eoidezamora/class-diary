@@ -225,9 +225,11 @@ def related_html(n, c):
 
 def quizlet_html(n):
     q = n.get("quizlet") or []
-    if not q:
+    ia = n.get("interactive") or []
+    if not q and not ia:
         return ""
     links = "".join(f'<a class="qz" href="{html.escape(x["url"])}" target="_blank" rel="noopener">Quizlet · {html.escape(x["title"])}</a>' for x in q)
+    links += "".join(f'<a class="qz ia" href="{html.escape(x["url"])}" target="_blank" rel="noopener">▶ Interactivo · {html.escape(x["title"])}</a>' for x in ia)
     return f'<div class="qzs">{links}</div>'
 
 
