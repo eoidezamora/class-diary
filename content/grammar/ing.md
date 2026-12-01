@@ -10,7 +10,7 @@ En pasado, con *was / were*: *What **were** you **doing** last night? – I **wa
 
 ### 3. Para qué sirve algo: *for cutting*
 
-Detrás de ***for***, el verbo va **siempre** en *-ing*: *Scissors are **for cutting**.* · *It's **for opening** wine bottles.* Nunca <s>*for cut*</s> ni <s>*for to cut*</s>.
+Detrás de ***for***, el verbo va **siempre** en *-ing*: *Scissors are **for cutting**.* · *It's **for opening** wine bottles.* Nunca <s>*for cut*</s> ni <s>*for to cut*</s>. Ojo: esto es la **función** del objeto; lo que una persona hace con él en un momento concreto va con *to*: *He used the scissors **to open** the box.*
 
 ### Ortografía
 
