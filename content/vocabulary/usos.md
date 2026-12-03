@@ -18,3 +18,5 @@ Para decir para qué sirve algo: ***It's for*** + verbo en *-ing* (*It's for cut
 | <span class="ico">🐎</span> *ride a horse* · *riding boots* | /raɪd ə hɔːs/ | montar a caballo · botas de montar |
 | <span class="ico">💃</span> *dance at a party* | /dɑːns ət ə ˈpɑːti/ | bailar en una fiesta |
 | <span class="ico">🚜</span> *work on a farm* | /wɜːk ɒn ə fɑːm/ | trabajar en una granja |
+| <span class="ico">👓</span> *glasses* · *for seeing better* | /ˈɡlɑːsɪz/ · /fə ˈsiːɪŋ ˈbetə/ | gafas · para ver mejor |
+| <span class="ico">🎧</span> *headphones* · *for listening to music* | /ˈhedfəʊnz/ · /fə ˈlɪsnɪŋ tə ˈmjuːzɪk/ | auriculares · para escuchar música |

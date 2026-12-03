@@ -27,4 +27,8 @@ En las negativas, en cambio, sí: *No, I'm not.* · *No, he isn't.*
 
 Las mismas reglas funcionan con los demostrativos: *Is this a pen? – No, it isn't.* · *Are these your keys? – Yes, they are.* En la respuesta usamos *it* o *they*, no *this* ni *these*. Más en [Demostrativos](grammar-demostrativos.html).
 
+### 5. Coletillas: *isn't it?*
+
+Para buscar que el otro asienta, repetimos el verbo al final, en negativo: *It's a bit chilly, **isn't it?*** – ***It is.*** Es como nuestro «¿verdad?» o «¿no?». Más informal y siempre igual: ***right?***
+
 **En resumen:** verbo delante del sujeto, *from* al final, y en las respuestas afirmativas la forma completa.

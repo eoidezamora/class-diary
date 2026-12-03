@@ -163,6 +163,11 @@
         12,
         "Videollamada",
         "vocabulario-de-videollamada"
+      ],
+      [
+        17,
+        "Small talk: isn't it?",
+        "small-talk"
       ]
     ]
   },
@@ -196,6 +201,11 @@
         16,
         "What's it for?",
         "what-s-it-for"
+      ],
+      [
+        17,
+        "Memo game: What's it for?",
+        "memo-game"
       ]
     ]
   },

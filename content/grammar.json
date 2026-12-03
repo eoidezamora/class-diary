@@ -70,6 +70,11 @@
         15,
         "Is this your key?",
         "whose-is-this"
+      ],
+      [
+        17,
+        "Coletillas: isn't it?",
+        "small-talk"
       ]
     ]
   },
@@ -103,6 +108,11 @@
         16,
         "Where were you last night?",
         "where-were-you-last-night"
+      ],
+      [
+        17,
+        "now / then",
+        "now-then"
       ]
     ],
     "interactive": [
@@ -278,7 +288,7 @@
     "id": "preposiciones",
     "title": "Preposiciones de lugar y tiempo",
     "en": "Prepositions of place and time",
-    "desc": "in / to the north, by / near / next to, in / on, on the 27th, in 1995.",
+    "desc": "in / to the north, by / near / next to, in / on / at, at home, on the 27th, in 1995.",
     "refs": [
       [
         9,
@@ -299,6 +309,11 @@
         13,
         "in u on",
         "lugar-in-u-on"
+      ],
+      [
+        17,
+        "in o at; at home",
+        "in-o-at"
       ]
     ]
   },
@@ -322,6 +337,11 @@
         16,
         "These boots are made for…",
         "these-boots-are-made-for"
+      ],
+      [
+        17,
+        "for the rain / for walking",
+        "these-boots"
       ]
     ]
   },
@@ -350,6 +370,11 @@
         16,
         "I was sleeping",
         "where-were-you-last-night"
+      ],
+      [
+        17,
+        "walking: -ng /ŋ/",
+        "these-boots"
       ]
     ]
   }

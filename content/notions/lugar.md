@@ -12,4 +12,8 @@ Las dos preposiciones pueden aparecer en la misma frase, cada una con su sentido
 
 > *I've got some keys <b>on</b> a key ring <b>in</b> my pocket.*
 
-**Truco:** si puedes meter la mano y cerrarla alrededor, es *in*; si está pegado, colgado o ensartado, es *on*.
+### *at*: un punto en el mapa
+
+Con edificios y sitios públicos aparece ***at***. ***in*** piensa en el **interior** (*It's raining, but I'm **in** the supermarket*); ***at*** piensa en el lugar como un **punto en el plano**, o en la **actividad** que hacemos allí (*I was **at** the cinema* = viendo una película). Muchas veces valen las dos: *I'm in / at the supermarket.* Y sin *the*: ***at home, at work, at school, at university***.
+
+**Truco:** si puedes meter la mano y cerrarla alrededor, es *in*; si está pegado, colgado o ensartado, es *on*; si es el sitio donde estás o donde pasa algo, *at*.

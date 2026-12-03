@@ -49,6 +49,11 @@
         13,
         "Cómo se leen los años",
         "como-se-leen"
+      ],
+      [
+        17,
+        "Los miles",
+        "los-miles"
       ]
     ],
     "interactive": [
@@ -88,14 +93,19 @@
   },
   {
     "id": "lugar",
-    "title": "Dónde está algo: in u on",
-    "en": "Position: in or on",
-    "desc": "in = dentro (in my bag); on = apoyado, colgado o ensartado (on a key ring, on the wall).",
+    "title": "Dónde está algo: in, on, at",
+    "en": "Position: in, on, at",
+    "desc": "in = dentro; on = apoyado o colgado; at = el sitio como punto (at the supermarket, at home).",
     "refs": [
       [
         13,
         "in o on: on a key ring",
         "lugar-in-u-on"
+      ],
+      [
+        17,
+        "in o at the supermarket",
+        "in-o-at"
       ]
     ]
   },
@@ -162,6 +172,11 @@
         16,
         "last night, yesterday, in 2005",
         "what-were-you-doing"
+      ],
+      [
+        17,
+        "now / then, tonight / last night",
+        "now-then"
       ]
     ]
   },
@@ -180,6 +195,11 @@
         16,
         "Hoy y ayer: is / was",
         "was-were"
+      ],
+      [
+        17,
+        "A bit chilly, isn't it?",
+        "small-talk"
       ]
     ],
     "interactive": [
@@ -245,6 +265,11 @@
         16,
         "What's it for? for + -ing",
         "what-s-it-for"
+      ],
+      [
+        17,
+        "What are they for? for the rain",
+        "memo-game"
       ]
     ]
   },

@@ -15,3 +15,7 @@ Con ***I think…*** expresamos lo que creemos, y si no estamos seguros lo añad
 ### 4. En una videollamada
 
 *You're on mute.* (tienes el micro silenciado) · *Can you hear me? – Yes, I can hear you.* · *Is it OK now?*
+
+### 5. Small talk: hablar del tiempo
+
+Para romper el hielo, una frase corta sobre el tiempo y una coletilla: ***A bit chilly, isn't it?*** – ***It is.*** · *Lovely day, **right?*** El tono baja al final: no es una pregunta de verdad, solo busca que el otro asienta.

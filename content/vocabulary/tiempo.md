@@ -15,6 +15,7 @@
 | <span class="ico">🍃</span> *cool* | /kuːl/ | fresquito (agradable) |
 | <span class="ico">🧣</span> *chilly* | /ˈtʃɪli/ | fresco (desagradable) |
 | <span class="ico">🌡️</span> *mild* | /maɪld/ | templado, suave |
+| <span class="ico">🤏</span> *a bit chilly* · *a little cold* | /ə bɪt ˈtʃɪli/ · /ə ˈlɪtl kəʊld/ | un poco fresco · un poco frío |
 | <span class="ico">🌞</span> *warm* | /wɔːm/ | cálido, calorcito |
 | <span class="ico">🔥</span> *hot* | /hɒt/ | caluroso, hace calor |
 | <span class="ico">🥵</span> *boiling* | /ˈbɔɪlɪŋ/ | achicharrante |

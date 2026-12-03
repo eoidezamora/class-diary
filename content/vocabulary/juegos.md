@@ -12,3 +12,6 @@
 | <span class="ico">🤥</span> *tell a lie* · *tell the truth* | /tel ə laɪ/ · /tel ðə truːθ/ | mentir · decir la verdad |
 | <span class="ico">✅</span> *true* · *false* | /truː/ · /fɔːls/ | verdadero · falso |
 | <span class="ico">🔥</span> *a liar* | /ˈlaɪə/ | un/a mentiroso/a |
+| <span class="ico">🃏</span> *a memory game* · *a memo game* | /ˈmeməri ɡeɪm/ | un juego de memoria (parejas) |
+| <span class="ico">👯</span> *It's a pair!* | /ɪts ə peə/ | ¡Pareja! |
+| <span class="ico">🔄</span> *turn over a card* | /tɜːn ˈəʊvə ə kɑːd/ | dar la vuelta a una carta |

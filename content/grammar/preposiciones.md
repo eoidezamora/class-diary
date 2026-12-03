@@ -15,6 +15,7 @@ Las preposiciones son pequeñas pero cambian el significado de la frase, y casi 
 
 - ***in*** = dentro de algo con volumen: *in my bag, in my pocket*.
 - ***on*** = apoyado, colgado o ensartado: *on the table, on the wall, on a key ring*.
+- ***at*** = el sitio como punto en el mapa, o donde pasa algo: *at the supermarket, at the cinema*; y sin *the*, ***at home, at work, at school, at university***. *in the supermarket* insiste en el interior.
 
 ### 4. Tiempo: *in* u *on*
 
@@ -28,4 +29,4 @@ Para decir una fecha completa: ***on the** 27th **of** November*.
 
 > *I was born <b>in</b> Zamora, <b>in</b> 1995, <b>on</b> the 15th of April.*
 
-**En resumen:** *in* para dentro, *to* para hacia fuera, *by* para la orilla; y en el calendario, *in* para meses y años, *on* para días.
+**En resumen:** *in* para dentro, *at* para el sitio, *to* para hacia fuera, *by* para la orilla; y en el calendario, *in* para meses y años, *on* para días.
