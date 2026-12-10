@@ -32,6 +32,10 @@ def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
 
 
+def hw_links(text):
+    return re.sub(r"(https?://[^\s<]+)", r'<a href="\1" target="_blank" rel="noopener">abrir ↗</a>', text)
+
+
 def homework(match):
     items = re.findall(r"\[([^|\]]+)\|([^\]]+)\]", match.group(0))
     rows = []
@@ -40,7 +44,7 @@ def homework(match):
         rows.append(
             f'<li><label><input type="checkbox" data-key="{{SESSION}}-{key}">'
             f'<span><strong>{html.escape(title)}</strong>'
-            f'<small>{html.escape(desc)}</small></span></label></li>'
+            f'<small>{hw_links(html.escape(desc))}</small></span></label></li>'
         )
     return (
         '<div class="hw"><div class="hw-head">Homework · Deberes para la próxima clase</div>'

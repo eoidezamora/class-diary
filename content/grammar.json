@@ -75,6 +75,11 @@
         17,
         "Coletillas: isn't it?",
         "small-talk"
+      ],
+      [
+        18,
+        "Is it her real name? – No, it isn't.",
+        "real-names"
       ]
     ]
   },
@@ -178,6 +183,11 @@
         15,
         "El orden de los adjetivos",
         "el-orden-de-los-adjetivos"
+      ],
+      [
+        18,
+        "Adjetivo + nombre: yellow taxis",
+        "made-in-the-usa"
       ]
     ]
   },
@@ -247,6 +257,11 @@
         14,
         "Plurales: some, masks, lamps",
         "plurales"
+      ],
+      [
+        18,
+        "a dirty dog, happy dogs, cold water",
+        "a-an-some"
       ]
     ]
   },
@@ -275,6 +290,16 @@
         16,
         "at my friend's",
         "what-were-you-doing"
+      ],
+      [
+        18,
+        "El posesivo no cambia con el plural",
+        "possessive-adjectives"
+      ],
+      [
+        18,
+        "What's his / her real name?",
+        "real-names"
       ]
     ],
     "interactive": [

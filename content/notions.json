@@ -54,6 +54,11 @@
         17,
         "Los miles",
         "los-miles"
+      ],
+      [
+        18,
+        "Hasta 999,999",
+        "los-numeros-grandes"
       ]
     ],
     "interactive": [
@@ -242,6 +247,11 @@
         16,
         "at my friend's",
         "what-were-you-doing"
+      ],
+      [
+        18,
+        "its, our, their",
+        "possessive-adjectives"
       ]
     ]
   },
@@ -301,6 +311,11 @@
         15,
         "El orden de los adjetivos",
         "el-orden-de-los-adjetivos"
+      ],
+      [
+        18,
+        "light blue, see-through",
+        "colours"
       ]
     ]
   },

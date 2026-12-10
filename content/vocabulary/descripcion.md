@@ -30,6 +30,11 @@
 | <span class="ico">🟢</span> *green* · *blue* | /ɡriːn/ · /bluː/ | verde · azul |
 | <span class="ico">🟣</span> *purple* | /ˈpɜːpl/ | morado |
 | <span class="ico">🥇</span> *gold* · *silver* | /ɡəʊld/ · /ˈsɪlvə/ | dorado · plateado |
+| <span class="ico">⚓</span> *navy blue* | /ˌneɪvi ˈbluː/ | azul marino |
+| <span class="ico">🔆</span> *light* + color | /laɪt/ | claro: *light blue* |
+| <span class="ico">🌑</span> *dark* + color | /dɑːk/ | oscuro: *dark green* |
+| <span class="ico">🎨</span> *deep* + color | /diːp/ | intenso: *deep red* |
+| <span class="ico">🪟</span> *transparent* · *see-through* | /trænsˈpærənt/ · /ˈsiː θruː/ | transparente |
 
 ### Material
 
