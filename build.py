@@ -217,9 +217,11 @@ def practica_page():
         for it in u["items"]:
             k = html.escape(it["code"] + "-" + it["title"]).lower()
             pad = (f'<a class="btn pad" href="{it["padlet"]}" target="_blank" rel="noopener">Padlet</a>' if it.get("padlet") else "")
+            ready = it.get("ready", True)
+            soon = '<p class="soon-tag">Aún no lo hemos visto en clase</p>' if not ready else ""
             cards.append(
-                f'<article class="mat-card prac"><span class="mat-code">{html.escape(it["code"])}</span>'
-                f'<div><h2>{html.escape(it["title"])}</h2><p>{html.escape(it["desc"])}</p>'
+                f'<article class="mat-card prac{"" if ready else " soon"}"><span class="mat-code">{html.escape(it["code"])}</span>'
+                f'<div><h2>{html.escape(it["title"])}</h2><p>{html.escape(it["desc"])}</p>{soon}'
                 f'<label class="done"><input type="checkbox" data-k="{k}"> Hecho</label></div>'
                 f'<div class="acts"><a class="btn" href="{it["url"]}" target="_blank" rel="noopener">Practise</a>{pad}</div></article>'
             )
@@ -232,12 +234,16 @@ def practica_page():
     css = ("<style>.prac .mat-code{font-size:1rem;width:76px;white-space:nowrap}.prac .acts{display:flex;flex-direction:column;gap:6px}.prac .btn.pad{background:#6b4c9a}"
            ".prac .done{display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--muted);margin-top:4px;cursor:pointer}"
            ".prac .done input{width:18px;height:18px}.prac.is-done{opacity:.6}"
+           ".prac.soon{background:repeating-linear-gradient(135deg,#f3f3f3 0 10px,#eaeaea 10px 20px);border-style:dashed;filter:grayscale(.6)}"
+           ".prac.soon h2{color:var(--muted)}.prac .soon-tag{display:inline-block;font-size:.85rem;font-weight:600;color:#555;background:#fff;border:1px solid #ccc;border-radius:99px;padding:2px 10px;margin:4px 0 0}"
+           ".legend-soon{display:inline-block;width:1.4em;height:1em;vertical-align:-2px;border:1px dashed #999;background:repeating-linear-gradient(135deg,#f3f3f3 0 4px,#e0e0e0 4px 8px)}"
            "@media(max-width:640px){.prac .acts{grid-column:1/-1;flex-direction:row}.prac .acts .btn{flex:1;text-align:center}}</style>")
     return (
         css + '<h1 class="month-title">Practise at your own pace</h1>'
         '<p class="intro">Todas las fichas interactivas del curso, por unidades, para practicar a tu ritmo. '
         'Se corrigen solas. Las que llevan <b>Padlet</b> terminan con un texto tuyo: escríbelo en la ficha, cópialo y pégalo en el Padlet. '
-        'Marca <b>Hecho</b> cuando la termines (se guarda en este dispositivo).</p>'
+        'Marca <b>Hecho</b> cuando la termines (se guarda en este dispositivo). '
+        'Las fichas <span class="legend-soon"></span> sombreadas son de temas que aún no hemos visto en clase.</p>'
         f'<div class="toc">{jump}</div>' + "".join(out) + js
     )
 
