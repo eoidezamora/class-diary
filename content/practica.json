@@ -8,7 +8,8 @@
         "title": "Meet Laura",
         "desc": "Lectura sobre tu profesora: verdadero o falso.",
         "url": "https://claude.ai/artifact/9Mpj9orG5QBfAt2VVFcJ9v",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       }
     ]
   },
@@ -21,91 +22,104 @@
         "title": "What's it for? Where's it from?",
         "desc": "17 objetos: para qué sirven, de dónde son, Whose / Who's.",
         "url": "https://claude.ai/artifact/48FpoJU4UcQGM5TgG5KRD2",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-06",
         "title": "Who am I? Celebrity check-in",
         "desc": "Datos personales, fechas y emails de famosos.",
         "url": "https://claude.ai/artifact/Tut7j4WycBUePkq9r6R1Sf",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-08",
         "title": "Who's it by?",
         "desc": "Preguntas con be y preposición al final.",
         "url": "https://claude.ai/artifact/Hum3XUkbzWhy1raGNNmpoZ",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-09",
         "title": "Review 1 · Sessions 1–8",
         "desc": "Repaso: deletreo, nacionalidades, be, Halloween y Bonfire Night.",
         "url": "https://claude.ai/artifact/D5CEjkd1mpRx7NcbU2im8J",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-10",
         "title": "What's this for? · Things",
         "desc": "this / that / these / those y for + -ing.",
         "url": "https://claude.ai/artifact/TaAAhLcJpZS9ySXWchGzeV",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-11",
         "title": "Me too! Me neither!",
         "desc": "Asentir y discrepar: Find your twin.",
         "url": "https://claude.ai/artifact/MVJGqApNeefovKJHwqAoS9",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-12",
         "title": "His or Her?",
         "desc": "Posesivos y nombres reales de famosos.",
         "url": "https://claude.ai/artifact/DkjK17enrvNV8nGb1K8TM8",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-13",
         "title": "One or More?",
         "desc": "Plurales con audio: /s/ /z/ /ɪz/, a / an.",
         "url": "https://claude.ai/artifact/19yvJonZsd6wU3YrtBBZvT",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-15",
         "title": "Grammar Review · Unit 1",
         "desc": "be, demostrativos, plurales, Whose, one / ones.",
         "url": "https://claude.ai/artifact/AC2gozKGjW5DxWWLuwEQyd",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-16",
         "title": "Numbers, dates & years",
         "desc": "Números altos, años, fechas y dictado.",
         "url": "https://claude.ai/artifact/CPZEZKFYRjj6mpa9ARiFkc",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U1-P1",
         "title": "PyCE · A personal profile",
         "desc": "Escribe un perfil y graba un Guess who?",
         "url": "https://claude.ai/artifact/NShW1GUC7vGYhq3GJeUdwm",
-        "padlet": "https://padlet.com/eoidezamora/pyce-a-personal-profile-a2-2026-27-s025zjkywv5i66dg972m"
+        "padlet": "https://padlet.com/eoidezamora/pyce-a-personal-profile-a2-2026-27-s025zjkywv5i66dg972m",
+        "ready": false
       },
       {
         "code": "U1-P2",
         "title": "PyCE · Lost property",
         "desc": "Un email a la oficina de objetos perdidos.",
         "url": "https://claude.ai/artifact/N8MKSR53ZiXBy5WuLuG9DQ",
-        "padlet": "https://padlet.com/eoidezamora/microwriting-lost-property-a2-2026-27-s025zi9enybak9vwpnpl"
+        "padlet": "https://padlet.com/eoidezamora/microwriting-lost-property-a2-2026-27-s025zi9enybak9vwpnpl",
+        "ready": false
       },
       {
         "code": "U1-P3",
         "title": "Completing a form",
         "desc": "Formulario de viaje y mayúsculas.",
         "url": "https://claude.ai/artifact/9A4GCHTE4mHpaJNWkbuN3E",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       }
     ]
   },
@@ -118,49 +132,56 @@
         "title": "Who's who?",
         "desc": "Juego: be y have got para describir personas.",
         "url": "https://claude.ai/artifact/SK5TbWcyqTpKcKHVVjJ1L7",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "U2-02",
         "title": "Describing people",
         "desc": "Diccionario visual de la descripción física.",
         "url": "https://claude.ai/artifact/X1stRSayoJirbD5nq6A3vv",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "U2-03",
         "title": "Opposites!",
         "desc": "Adjetivos y sus contrarios con audio; very, really, quite.",
         "url": "https://claude.ai/artifact/SoRfPc4aGPuuDu5i2hztsj",
-        "padlet": "https://padlet.com/eoidezamora/microwriting-very-really-quite-opposites-a2-2026-27-s0269ba8biag4tq3u88l"
+        "padlet": "https://padlet.com/eoidezamora/microwriting-very-really-quite-opposites-a2-2026-27-s0269ba8biag4tq3u88l",
+        "ready": true
       },
       {
         "code": "U2-04",
         "title": "As slow as a snail!",
         "desc": "Comparaciones con as… as y like.",
         "url": "https://claude.ai/artifact/DxoTuXxRZkbvmq7X3ocuT6",
-        "padlet": "https://padlet.com/eoidezamora/microwriting-as-slow-as-a-snail-similes-a2-2026-27-s0269bas47v8b625qr9g"
+        "padlet": "https://padlet.com/eoidezamora/microwriting-as-slow-as-a-snail-similes-a2-2026-27-s0269bas47v8b625qr9g",
+        "ready": false
       },
       {
         "code": "U2-P1",
         "title": "PyCE · My daily routine",
         "desc": "Tu rutina en 75–100 palabras.",
         "url": "https://claude.ai/artifact/48zeyaGxXMMGd3QgTn9Go5",
-        "padlet": "https://padlet.com/eoidezamora/pyce-a-daily-routine-a2-2026-27-s025zjjoc5bv6cr0wgz4"
+        "padlet": "https://padlet.com/eoidezamora/pyce-a-daily-routine-a2-2026-27-s025zjjoc5bv6cr0wgz4",
+        "ready": false
       },
       {
         "code": "U2-P1b",
         "title": "PyCE · Guess my person",
         "desc": "Describe a tu personaje secreto; los demás adivinan.",
         "url": "https://claude.ai/artifact/9ZtjAUbk5GYCzvk29MXvcw",
-        "padlet": "https://padlet.com/eoidezamora/microwriting-guess-my-person-who-s-who-a2-2026-27-s0261hzcvucqnhd6g87n"
+        "padlet": "https://padlet.com/eoidezamora/microwriting-guess-my-person-who-s-who-a2-2026-27-s0261hzcvucqnhd6g87n",
+        "ready": false
       },
       {
         "code": "U2-P2",
         "title": "PyCE · My important person",
         "desc": "Una persona importante para ti.",
         "url": "https://claude.ai/artifact/SPh3cyC7N1XhdzxMru5CuP",
-        "padlet": "https://padlet.com/eoidezamora/pyce-my-important-person-a2-2026-27-s025zjk40eqsyvwsc7aa"
+        "padlet": "https://padlet.com/eoidezamora/pyce-my-important-person-a2-2026-27-s025zjk40eqsyvwsc7aa",
+        "ready": false
       }
     ]
   },
@@ -173,21 +194,24 @@
         "title": "What's the weather like?",
         "desc": "be ahora y ayer: is / was, are / were.",
         "url": "https://claude.ai/artifact/TDHqeJQsVKSNVxEayQk6cq",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "U3-02",
         "title": "Six cities, six skies",
         "desc": "Weather o climate, How hot is hot?",
         "url": "https://claude.ai/artifact/NruTNupvxyq4GzVqVS4kzU",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "U3-03",
         "title": "Weather in songs",
         "desc": "Canciones con el tiempo y modismos.",
         "url": "https://claude.ai/artifact/GRbnX3fv6BGT8DfnQYDXPV",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       }
     ]
   },
@@ -200,56 +224,64 @@
         "title": "Days of the Week Gods",
         "desc": "¿De qué dioses vienen los días de la semana?",
         "url": "https://claude.ai/artifact/Ft3byqpQtg8jgtYzZzrC1x",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "C-11",
         "title": "Days of the Week · Did you know?",
         "desc": "Curiosidades de los días de la semana.",
         "url": "https://claude.ai/artifact/8HAevRiipyeqCdPAryDLGZ",
-        "padlet": null
+        "padlet": null,
+        "ready": true
       },
       {
         "code": "C-12",
         "title": "The Magic of Christmas",
         "desc": "Tradiciones navideñas británicas.",
         "url": "https://claude.ai/artifact/X7T21EC4djJc8Nwu6GWFW8",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "C-12",
         "title": "Grinch or Elf?",
         "desc": "Escribe tu artículo navideño y grábate.",
         "url": "https://claude.ai/artifact/3AXsMDrj7XCjCuh7sbCiUK",
-        "padlet": "https://padlet.com/eoidezamora/grinch-or-elf-christmas-write-record-a2-2026-27-s025zid9j2a16jr19ymr"
+        "padlet": "https://padlet.com/eoidezamora/grinch-or-elf-christmas-write-record-a2-2026-27-s025zid9j2a16jr19ymr",
+        "ready": false
       },
       {
         "code": "C-12",
         "title": "Christmas Day in England",
         "desc": "El día de Navidad de los Taylor, con audio.",
         "url": "https://claude.ai/artifact/Bcgg8cXWyZ9M7Bh3FqRMgg",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "C-12",
         "title": "Hogmanay · New Year in Scotland",
         "desc": "La Nochevieja escocesa, con audio.",
         "url": "https://claude.ai/artifact/KR9oN5nnB2pEUdQbEwfVjD",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "C-12",
         "title": "London Legends",
         "desc": "Ocho leyendas de Londres, con audio.",
         "url": "https://claude.ai/artifact/AKfyx7sC3HGoyRaR47m2Sw",
-        "padlet": null
+        "padlet": null,
+        "ready": false
       },
       {
         "code": "C-12",
         "title": "PyCE · A legend from my town",
         "desc": "Escribe una leyenda de tu ciudad.",
         "url": "https://claude.ai/artifact/6ZStJQf8KTdNFGGkgkfeEk",
-        "padlet": "https://padlet.com/eoidezamora/microwriting-a-legend-from-my-town-a2-2026-27-s0261lbsh61f98d89uhl"
+        "padlet": "https://padlet.com/eoidezamora/microwriting-a-legend-from-my-town-a2-2026-27-s0261lbsh61f98d89uhl",
+        "ready": false
       }
     ]
   }
