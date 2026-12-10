@@ -225,7 +225,7 @@
         "desc": "¿De qué dioses vienen los días de la semana?",
         "url": "https://claude.ai/artifact/Ft3byqpQtg8jgtYzZzrC1x",
         "padlet": null,
-        "ready": true
+        "ready": false
       },
       {
         "code": "C-11",
@@ -233,7 +233,7 @@
         "desc": "Curiosidades de los días de la semana.",
         "url": "https://claude.ai/artifact/8HAevRiipyeqCdPAryDLGZ",
         "padlet": null,
-        "ready": true
+        "ready": false
       },
       {
         "code": "C-12",
