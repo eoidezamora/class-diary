@@ -160,6 +160,30 @@
         "ready": false
       },
       {
+        "code": "U2-06",
+        "title": "What were they wearing?",
+        "desc": "Ropa con audio, was / were + -ing, there was / were, some / any.",
+        "url": "https://claude.ai/artifact/LQ8YC4zuxconjwpLN31V9j",
+        "padlet": null,
+        "ready": false
+      },
+      {
+        "code": "U2-07",
+        "title": "Present continuous: uses",
+        "desc": "Ahora, estos días, cambios, quejas con always, planes y describir imágenes.",
+        "url": "https://claude.ai/artifact/1wCMvo5EDz1U7eUZpC12HY",
+        "padlet": null,
+        "ready": false
+      },
+      {
+        "code": "U2-08",
+        "title": "Past continuous: uses",
+        "desc": "Was / were + -ing en contraste con el presente y un juego de coartadas.",
+        "url": "https://claude.ai/artifact/HdjSjvQKu4uL8e72qusbVJ",
+        "padlet": null,
+        "ready": false
+      },
+      {
         "code": "U2-P1",
         "title": "PyCE · My daily routine",
         "desc": "Tu rutina en 75–100 palabras.",
@@ -181,6 +205,22 @@
         "desc": "Una persona importante para ti.",
         "url": "https://claude.ai/artifact/SPh3cyC7N1XhdzxMru5CuP",
         "padlet": "https://padlet.com/eoidezamora/pyce-my-important-person-a2-2026-27-s025zjk40eqsyvwsc7aa",
+        "ready": false
+      },
+      {
+        "code": "U2-P3",
+        "title": "PyCE · A photo that tells a story",
+        "desc": "Cuenta un momento importante a partir de una foto.",
+        "url": "https://claude.ai/artifact/LU3fKq7SPKUXZ1dYLk6zMS",
+        "padlet": "https://padlet.com/eoidezamora/pyce-a-photo-that-tells-a-story-a2-2026-27-s0269ckifz3dqxcfzqhq",
+        "ready": false
+      },
+      {
+        "code": "U2-P4",
+        "title": "PyCE · Who do you take after?",
+        "desc": "Compárate con alguien de tu familia: taller than, as… as.",
+        "url": "https://claude.ai/artifact/M8gfgRDFJF6kgbMWwCUYGi",
+        "padlet": "https://padlet.com/eoidezamora/pyce-who-do-you-take-after-family-likeness-a2-2026-27-s0269cvth73stsi8usa7",
         "ready": false
       }
     ]
