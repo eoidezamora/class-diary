@@ -123,6 +123,7 @@ def nav(months, current):
     for c in COLLECTIONS:
         links.append(f'<a href="{c["key"]}.html" class="{"on" if current == c["key"] else ""}">{c["label"]}</a>')
     links.append('<a href="materiales.html" class="{}">Materiales</a>'.format("on" if current == "materiales" else ""))
+    links.append('<a href="practica.html" class="{}">Practise</a>'.format("on" if current == "practica" else ""))
     return '<nav class="months" aria-label="Meses">' + "".join(links) + "</nav>"
 
 
@@ -203,6 +204,41 @@ def materials_page(months):
         '<h1 class="month-title">Materiales</h1>'
         '<p class="intro">Las fichas de clase (worksheets) en PDF, para repasar o imprimir. '
         'Cada ficha indica en qué sesiones la usamos.</p>' + "".join(cards)
+    )
+
+
+def practica_page():
+    path = CONTENT / "practica.json"
+    units = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    jump = "".join(f'<a href="#{u["id"]}">{html.escape(u["title"])}<small>{len(u["items"])}</small></a>' for u in units)
+    out = []
+    for u in units:
+        cards = []
+        for it in u["items"]:
+            k = html.escape(it["code"] + "-" + it["title"]).lower()
+            pad = (f'<a class="btn pad" href="{it["padlet"]}" target="_blank" rel="noopener">Padlet</a>' if it.get("padlet") else "")
+            cards.append(
+                f'<article class="mat-card prac"><span class="mat-code">{html.escape(it["code"])}</span>'
+                f'<div><h2>{html.escape(it["title"])}</h2><p>{html.escape(it["desc"])}</p>'
+                f'<label class="done"><input type="checkbox" data-k="{k}"> Hecho</label></div>'
+                f'<div class="acts"><a class="btn" href="{it["url"]}" target="_blank" rel="noopener">Practise</a>{pad}</div></article>'
+            )
+        out.append(f'<h2 class="section-title" id="{u["id"]}">{html.escape(u["title"])}</h2>' + "".join(cards))
+    js = ("<script>(function(){var K='practica-hecho';var d={};try{d=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}"
+          "document.querySelectorAll('.prac input[data-k]').forEach(function(i){i.checked=!!d[i.dataset.k];"
+          "i.closest('.prac').classList.toggle('is-done',i.checked);i.addEventListener('change',function(){"
+          "if(i.checked)d[i.dataset.k]=1;else delete d[i.dataset.k];i.closest('.prac').classList.toggle('is-done',i.checked);"
+          "try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}})})})();</script>")
+    css = ("<style>.prac .mat-code{font-size:1rem;width:76px;white-space:nowrap}.prac .acts{display:flex;flex-direction:column;gap:6px}.prac .btn.pad{background:#6b4c9a}"
+           ".prac .done{display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--muted);margin-top:4px;cursor:pointer}"
+           ".prac .done input{width:18px;height:18px}.prac.is-done{opacity:.6}"
+           "@media(max-width:640px){.prac .acts{grid-column:1/-1;flex-direction:row}.prac .acts .btn{flex:1;text-align:center}}</style>")
+    return (
+        css + '<h1 class="month-title">Practise at your own pace</h1>'
+        '<p class="intro">Todas las fichas interactivas del curso, por unidades, para practicar a tu ritmo. '
+        'Se corrigen solas. Las que llevan <b>Padlet</b> terminan con un texto tuyo: escríbelo en la ficha, cópialo y pégalo en el Padlet. '
+        'Marca <b>Hecho</b> cuando la termines (se guarda en este dispositivo).</p>'
+        f'<div class="toc">{jump}</div>' + "".join(out) + js
     )
 
 
@@ -437,6 +473,9 @@ def build():
         (ROOT / f'{m["slug"]}.html').write_text(page(f'{m["title"]} · {SITE_TITLE}', months, m["slug"], main), encoding="utf-8")
     (ROOT / "materiales.html").write_text(
         page(f"Materiales · {SITE_TITLE}", months, "materiales", materials_page(months)), encoding="utf-8"
+    )
+    (ROOT / "practica.html").write_text(
+        page(f"Practise · {SITE_TITLE}", months, "practica", practica_page()), encoding="utf-8"
     )
     for c in COLLECTIONS:
         for n in c["items"]:
