@@ -36,16 +36,18 @@ Para decir una fecha completa: ***on the** 27th **of** November*.
 
 > *I was born <b>in</b> Zamora, <b>in</b> 1995, <b>on</b> the 15th of April.*
 
-### 5. La pirámide *in – on – at*
+### 5. La pirámide *at – on – in*
 
-Las tres sirven para el lugar y para el tiempo, de lo más grande a lo más exacto:
+Las tres sirven para el lugar y para el tiempo. Arriba, lo más pequeño y exacto (*at*); abajo, lo más grande (*in*):
 
-| | Tiempo | Lugar |
-| --- | --- | --- |
-| ***in*** · lo más grande | *in 2026, in December, in the morning* | *in Spain, in Zamora, in the kitchen, in a car* |
-| ***on*** · un día, una superficie | *on Monday, on the 15th of December* | *on the table, on the second floor, on the bus* |
-| ***at*** · un punto exacto | *at 9 o'clock, at night, at the weekend* | *at home, at work, at the bus stop, at number 12* |
+| | Lugar | Tiempo | Excepciones |
+| --- | --- | --- | --- |
+| ***at*** · un punto exacto | *at the bus stop, at number 12, at home, at work* | *at 9 o'clock, at lunchtime*; **periodos festivos**: *at Christmas, at Easter, at New Year* | *at night*, *at the weekend* 🇬🇧, *at the moment* |
+| ***on*** · una superficie, un día | *on the table, on the wall, on the second floor, on the bus* | *on Monday, on the 15th of December, on Christmas Day* | *on Monday morning* (día + parte del día) |
+| ***in*** · lo más grande, un espacio | *in Spain, in Zamora, in the kitchen, in a car* | *in 2026, in December, in winter, in the morning* | *in a car*, pero *on the bus*; *in the morning*, pero *at night* |
+
+Las fiestas: *at Christmas* (las Navidades, varios días), pero ***on** Christmas Day* (el día 25).
 
 Calles: 🇬🇧 *She lives **in** Oxford Street* · 🇺🇸 *on Fifth Avenue*; con número, ***at** 12 Oxford Street*.
 
-**En resumen:** *in* para dentro, *on* para encima, *under* para debajo, *at* para el sitio exacto, *to* para hacia fuera, *by* para la orilla, *near* sin *of* y *next to* con *to*; y en el calendario, *in* para meses, años y partes del día, *on* para días y fechas, *at* para horas, *at night* y *at the weekend*.
+**En resumen:** *in* para dentro, *on* para encima, *under* para debajo, *at* para el sitio exacto, *to* para hacia fuera, *by* para la orilla, *near* sin *of* y *next to* con *to*; y en el calendario, *in* para meses, años y partes del día, *on* para días y fechas, *at* para horas, fiestas (*at Christmas*), *at night* y *at the weekend*.
