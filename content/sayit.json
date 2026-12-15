@@ -9,7 +9,7 @@
     {"id": "teen-ty", "label": "-teen o -ty", "sessions": [11]},
     {"id": "consonantes", "label": "Consonantes finales: masks, lamps", "sessions": [14]},
     {"id": "ture-where", "label": "-ture · where o were", "sessions": [16]},
-    {"id": "letras-mudas", "label": "Letras mudas: night, walk", "sessions": [17]},
+    {"id": "letras-mudas", "label": "Letras mudas: night, walk, wrong", "sessions": [17, 19]},
     {"id": "through", "label": "through, fries, sweat", "sessions": [18]}
   ]
 }
