@@ -236,7 +236,12 @@ def practica_page():
                 f'<label class="done"><input type="checkbox" data-k="{k}"> Hecho</label></div>'
                 f'<div class="acts"><a class="btn" href="{it["url"]}" target="_blank" rel="noopener">Practise</a>{pad}</div></article>'
             )
-        out.append(f'<h2 class="section-title" id="{u["id"]}">{html.escape(u["title"])}</h2>' + "".join(cards))
+        snd = [s for s in _SAY.get("sounds", []) if s.get("unit") == u["id"]]
+        say = ""
+        if snd:
+            say = ('<div class="say-row"><b>🔊 Say it!</b> ' + " ".join(
+                f'<a href="{_SAY["url"]}#{s["id"]}" target="_blank" rel="noopener">{html.escape(s["label"])}</a>' for s in snd) + '</div>')
+        out.append(f'<h2 class="section-title" id="{u["id"]}">{html.escape(u["title"])}</h2>' + say + "".join(cards))
     js = ("<script>(function(){var K='practica-hecho';var d={};try{d=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}"
           "document.querySelectorAll('.prac input[data-k]').forEach(function(i){i.checked=!!d[i.dataset.k];"
           "i.closest('.prac').classList.toggle('is-done',i.checked);i.addEventListener('change',function(){"
@@ -245,6 +250,7 @@ def practica_page():
     css = ("<style>.prac .mat-code{font-size:1rem;width:76px;white-space:nowrap}.prac .acts{display:flex;flex-direction:column;gap:6px}.prac .btn.pad{background:#6b4c9a}"
            ".prac .done{display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--muted);margin-top:4px;cursor:pointer}"
            ".prac .done input{width:18px;height:18px}.prac.is-done{opacity:.6}"
+           ".say-row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#F3E8FA;font-size:.9rem}.say-row b{color:#6A1B9A}.say-row a{background:#fff;border:1px solid #E7E1D8;border-radius:999px;padding:3px 10px;text-decoration:none;color:#6A1B9A;font-weight:700}"
            "@media(max-width:640px){.prac .acts{grid-column:1/-1;flex-direction:row}.prac .acts .btn{flex:1;text-align:center}}</style>")
     return (
         css + '<h1 class="month-title">Practise at your own pace</h1>'
