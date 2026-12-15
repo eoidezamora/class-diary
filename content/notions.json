@@ -252,6 +252,11 @@
         18,
         "its, our, their",
         "possessive-adjectives"
+      ],
+      [
+        19,
+        "Ana and Luis's cars",
+        "ana-s-and-luis-s-cars"
       ]
     ]
   },
@@ -316,6 +321,11 @@
         18,
         "light blue, see-through",
         "colours"
+      ],
+      [
+        19,
+        "high, tall, long",
+        "high-o-tall"
       ]
     ]
   },
