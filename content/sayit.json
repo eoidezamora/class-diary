@@ -1,0 +1,15 @@
+{
+  "url": "https://claude.ai/artifact/HbxJkndhm7bNhkDnhUfXWv",
+  "sounds": [
+    {"id": "th", "label": "/ð/: this, they, the", "sessions": [2]},
+    {"id": "contracciones", "label": "Contracciones: I'm, you're, they're", "sessions": [2, 3]},
+    {"id": "island", "label": "island, Ireland · aren't", "sessions": [6]},
+    {"id": "schwa", "label": "La schwa /ə/", "sessions": [7, 8]},
+    {"id": "ch", "label": "<ch>, la «o de los monjes», the /ðə/ /ði/", "sessions": [9]},
+    {"id": "teen-ty", "label": "-teen o -ty", "sessions": [11]},
+    {"id": "consonantes", "label": "Consonantes finales: masks, lamps", "sessions": [14]},
+    {"id": "ture-where", "label": "-ture · where o were", "sessions": [16]},
+    {"id": "letras-mudas", "label": "Letras mudas: night, walk", "sessions": [17]},
+    {"id": "through", "label": "through, fries, sweat", "sessions": [18]}
+  ]
+}
