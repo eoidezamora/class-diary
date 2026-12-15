@@ -1,15 +1,16 @@
 {
   "url": "https://claude.ai/artifact/HbxJkndhm7bNhkDnhUfXWv",
   "sounds": [
-    {"id": "th", "label": "/ð/: this, they, the", "sessions": [2]},
-    {"id": "contracciones", "label": "Contracciones: I'm, you're, they're", "sessions": [2, 3]},
-    {"id": "island", "label": "island, Ireland · aren't", "sessions": [6]},
-    {"id": "schwa", "label": "La schwa /ə/", "sessions": [7, 8]},
-    {"id": "ch", "label": "<ch>, la «o de los monjes», the /ðə/ /ði/", "sessions": [9]},
-    {"id": "teen-ty", "label": "-teen o -ty", "sessions": [11]},
-    {"id": "consonantes", "label": "Consonantes finales: masks, lamps", "sessions": [14]},
-    {"id": "ture-where", "label": "-ture · where o were", "sessions": [16]},
-    {"id": "letras-mudas", "label": "Letras mudas: night, walk", "sessions": [17]},
-    {"id": "through", "label": "through, fries, sweat", "sessions": [18]}
+    {"id": "th", "label": "/ð/: this, they, the", "sessions": [2], "unit": "u0"},
+    {"id": "contracciones", "label": "Contracciones: I'm, you're, they're", "sessions": [2, 3], "unit": "u0"},
+    {"id": "island", "label": "island, Ireland · aren't", "sessions": [6], "unit": "u1"},
+    {"id": "schwa", "label": "La schwa /ə/", "sessions": [7, 8], "unit": "u1"},
+    {"id": "ch", "label": "<ch>, la «o de los monjes», the /ðə/ /ði/", "sessions": [9], "unit": "u1"},
+    {"id": "teen-ty", "label": "-teen o -ty", "sessions": [11], "unit": "u1"},
+    {"id": "consonantes", "label": "Consonantes finales: masks, lamps", "sessions": [14], "unit": "u1"},
+    {"id": "ture-where", "label": "-ture · where o were", "sessions": [16], "unit": "u1"},
+    {"id": "letras-mudas", "label": "Letras mudas: night, walk, wrong", "sessions": [17, 19], "unit": "u1"},
+    {"id": "through", "label": "through, fries, sweat", "sessions": [18], "unit": "u2"},
+    {"id": "ou", "label": "ou = /ʌ/: young, country, cousin", "sessions": [19], "unit": "u2"}
   ]
 }

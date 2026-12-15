@@ -238,7 +238,12 @@ def practica_page():
                 f'<label class="done"><input type="checkbox" data-k="{k}"> Hecho</label></div>'
                 f'<div class="acts"><a class="btn" href="{it["url"]}" target="_blank" rel="noopener">Practise</a>{pad}</div></article>'
             )
-        out.append(f'<h2 class="section-title" id="{u["id"]}">{html.escape(u["title"])}</h2>' + "".join(cards))
+        snd = [s for s in _SAY.get("sounds", []) if s.get("unit") == u["id"]]
+        say = ""
+        if snd:
+            say = ('<div class="say-row"><b>🔊 Say it!</b> ' + " ".join(
+                f'<a href="{_SAY["url"]}#{s["id"]}" target="_blank" rel="noopener">{html.escape(s["label"])}</a>' for s in snd) + '</div>')
+        out.append(f'<h2 class="section-title" id="{u["id"]}">{html.escape(u["title"])}</h2>' + say + "".join(cards))
     js = ("<script>(function(){var K='practica-hecho';var d={};try{d=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}"
           "document.querySelectorAll('.prac input[data-k]').forEach(function(i){i.checked=!!d[i.dataset.k];"
           "i.closest('.prac').classList.toggle('is-done',i.checked);i.addEventListener('change',function(){"
@@ -250,6 +255,7 @@ def practica_page():
            ".prac.soon{background:repeating-linear-gradient(135deg,#f3f3f3 0 10px,#eaeaea 10px 20px);border-style:dashed;filter:grayscale(.6)}"
            ".prac.soon h2{color:var(--muted)}.prac .soon-tag{display:inline-block;font-size:.85rem;font-weight:600;color:#555;background:#fff;border:1px solid #ccc;border-radius:99px;padding:2px 10px;margin:4px 0 0}"
            ".legend-soon{display:inline-block;width:1.4em;height:1em;vertical-align:-2px;border:1px dashed #999;background:repeating-linear-gradient(135deg,#f3f3f3 0 4px,#e0e0e0 4px 8px)}"
+           ".say-row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#F3E8FA;font-size:.9rem}.say-row b{color:#6A1B9A}.say-row a{background:#fff;border:1px solid #E7E1D8;border-radius:999px;padding:3px 10px;text-decoration:none;color:#6A1B9A;font-weight:700}"
            "@media(max-width:640px){.prac .acts{grid-column:1/-1;flex-direction:row}.prac .acts .btn{flex:1;text-align:center}}</style>")
     return (
         css + '<h1 class="month-title">Practise at your own pace</h1>'
