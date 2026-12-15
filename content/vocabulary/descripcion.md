@@ -10,6 +10,11 @@
 
 - **¿*high* o *tall*?** ***high*** ↔ ***low*** para la altura desde el suelo (*a high mountain, a low tunnel*); ***tall*** ↔ ***short*** para personas, árboles y edificios (*a tall man, a tall building*). ***long*** ↔ ***short*** para la longitud (*a long river, short hair*). Así que *short* tiene dos contrarios: *tall* y *long*.
 
+![Length, algo que cuelga (flecha hacia abajo): long y short. Height, algo que sale del suelo (flecha hacia arriba): tall / short, high / low](assets/length-height.svg)
+
+- ***length*** /leŋθ/ (longitud) se mide **hacia abajo**, como algo que cuelga: pelo, una bufanda, un río → ***long / short***.
+- ***height*** /haɪt/ (altura) se mide **hacia arriba**, desde el suelo → ***tall / short*** (personas, árboles, edificios) y ***high / low*** (montañas, cosas que están arriba). En *height* la *gh* no suena, como en *night*.
+
 | Inglés | Pronunciación (RP) | Español |
 | --- | --- | --- |
 | <span class="ico">🏔️</span> *high* · *low* | /haɪ/ · /ləʊ/ | alto · bajo (altura) |

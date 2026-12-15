@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-label="Length: algo que cuelga, con una flecha hacia abajo: long y short. Height: algo que sale del suelo, con una flecha hacia arriba: tall, high, short y low.">
+<rect width="680" height="330" rx="16" fill="#FAF7F2"/>
+<!-- LENGTH -->
+<rect x="12" y="12" width="320" height="306" rx="12" fill="#fff" stroke="#E7E1D8"/>
+<text x="172" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#1565C0">LENGTH /leŋθ/</text>
+<text x="172" y="62" text-anchor="middle" font-size="13" fill="#5B6170">longitud: algo que cuelga ↓</text>
+<line x1="40" y1="82" x2="300" y2="82" stroke="#37474F" stroke-width="6" stroke-linecap="round"/>
+<!-- long scarf -->
+<path d="M95 82 C88 140 102 190 92 250" stroke="#C62828" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M84 250 l4 18 M92 252 l0 18 M100 250 l-2 18" stroke="#C62828" stroke-width="3"/>
+<text x="95" y="298" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2430">long</text>
+<!-- short scarf -->
+<path d="M175 82 C171 105 179 120 174 138" stroke="#2E7D32" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M166 138 l4 16 M174 140 l0 16 M182 138 l-2 16" stroke="#2E7D32" stroke-width="3"/>
+<text x="175" y="180" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2430">short</text>
+<!-- down arrow -->
+<line x1="262" y1="96" x2="262" y2="250" stroke="#1565C0" stroke-width="5"/>
+<path d="M248 236 l14 22 l14 -22 z" fill="#1565C0"/>
+<text x="245" y="300" text-anchor="middle" font-size="12" fill="#5B6170">long hair, a long scarf,</text>
+<text x="245" y="314" text-anchor="middle" font-size="12" fill="#5B6170">a long river</text>
+<!-- HEIGHT -->
+<rect x="348" y="12" width="320" height="306" rx="12" fill="#fff" stroke="#E7E1D8"/>
+<text x="508" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#6A1B9A">HEIGHT /haɪt/</text>
+<text x="508" y="62" text-anchor="middle" font-size="13" fill="#5B6170">altura: algo que sale del suelo ↑</text>
+<line x1="364" y1="262" x2="652" y2="262" stroke="#8D6E00" stroke-width="6" stroke-linecap="round"/>
+<!-- tall building -->
+<rect x="380" y="100" width="50" height="162" fill="#7FB2F0" stroke="#1565C0" stroke-width="3"/>
+<g fill="#fff"><rect x="390" y="112" width="10" height="12"/><rect x="410" y="112" width="10" height="12"/><rect x="390" y="140" width="10" height="12"/><rect x="410" y="140" width="10" height="12"/><rect x="390" y="168" width="10" height="12"/><rect x="410" y="168" width="10" height="12"/><rect x="390" y="196" width="10" height="12"/><rect x="410" y="196" width="10" height="12"/></g>
+<text x="405" y="288" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2430">tall</text>
+<!-- short house -->
+<path d="M448 262 v-40 h40 v40 z" fill="#F29A6B" stroke="#B23A00" stroke-width="3"/><path d="M442 224 l26 -22 l26 22 z" fill="#C62828"/>
+<text x="468" y="288" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2430">short</text>
+<!-- high / low mountain -->
+<path d="M500 262 l48 -150 l48 150 z" fill="#A5D6A7" stroke="#2E7D32" stroke-width="3"/><path d="M533 160 l15 -48 l15 48 l-8 -6 l-7 8 l-7 -8 z" fill="#fff"/>
+<text x="548" y="288" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2430">high</text>
+<path d="M590 262 q22 -40 44 0 z" fill="#C5E1A5" stroke="#2E7D32" stroke-width="3"/>
+<text x="612" y="288" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2430">low</text>
+<!-- up arrow -->
+<line x1="645" y1="250" x2="645" y2="100" stroke="#6A1B9A" stroke-width="5"/>
+<path d="M631 112 l14 -22 l14 22 z" fill="#6A1B9A"/>
+<text x="508" y="312" text-anchor="middle" font-size="12" fill="#5B6170">a tall man, a tall building · a high mountain</text>
+</svg>
