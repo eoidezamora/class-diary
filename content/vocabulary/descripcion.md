@@ -8,6 +8,13 @@
 | <span class="ico">📄</span> *thin* · *thick* | /θɪn/ · /θɪk/ | fino · grueso |
 | <span class="ico">🏋️</span> *heavy* · *light* | /ˈhevi/ · /laɪt/ | pesado · ligero |
 
+- **¿*high* o *tall*?** ***high*** ↔ ***low*** para la altura desde el suelo (*a high mountain, a low tunnel*); ***tall*** ↔ ***short*** para personas, árboles y edificios (*a tall man, a tall building*). ***long*** ↔ ***short*** para la longitud (*a long river, short hair*). Así que *short* tiene dos contrarios: *tall* y *long*.
+
+| Inglés | Pronunciación (RP) | Español |
+| --- | --- | --- |
+| <span class="ico">🏔️</span> *high* · *low* | /haɪ/ · /ləʊ/ | alto · bajo (altura) |
+| <span class="ico">🦒</span> *tall* · *short* | /tɔːl/ · /ʃɔːt/ | alto · bajo (personas, edificios) |
+
 ### Forma
 
 | Inglés | Pronunciación (RP) | Español |

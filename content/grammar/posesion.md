@@ -32,4 +32,16 @@ El *'s* sirve para cosas (*Ana's bag*) y también para relaciones entre personas
 
 Con *at* y el *'s* del dueño, no hace falta decir *house*: *I was **at my friend's*** (en casa de mi amiga) · *at Ana's* · *at my mum's*.
 
-**En resumen:** *his* (de él) y *her* (de ella); dueño + *'s* + cosa; *Whose?* para preguntar; y *its* sin apóstrofo para «su» de una cosa.
+### 7. Dos dueños: compartido o distributivo
+
+Cuando hay **dos dueños**, el lugar del ***'s*** nos dice si la cosa es de los dos juntos o de cada uno por separado.
+
+| | Dónde va el *'s* | Ejemplo |
+| --- | --- | --- |
+| **Compartido** (de los dos juntos) | solo en el **último** nombre | *It's **Ana and Luis's** car.* (un coche de los dos) · ***Ana and Luis's** children* |
+| **Distributivo** (cada uno el suyo) | en **los dos** nombres, y la cosa en plural | *They're **Ana's and Luis's** cars.* (el de Ana y el de Luis) |
+
+- Truco: si puedes decir «el de Ana **y** el de Luis», es distributivo → *'s* en los dos. Si es «de Ana y Luis» (juntos), *'s* solo al final.
+- Con los adjetivos posesivos funciona igual: ***our** car* (de los dos) · ***my** car and **his** car* (cada uno el suyo).
+
+**En resumen:** *his* (de él) y *her* (de ella); dueño + *'s* + cosa; *Whose?* para preguntar; *its* sin apóstrofo para «su» de una cosa; y con dos dueños, *Ana and Luis's* (de los dos) o *Ana's and Luis's* (de cada uno).

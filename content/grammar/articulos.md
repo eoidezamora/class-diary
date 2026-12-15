@@ -21,4 +21,17 @@ Algunos objetos formados por dos partes iguales son **siempre plurales** en ingl
 
 Muchos plurales terminan en varias consonantes seguidas, y hay que pronunciarlas todas para que se oiga que es plural: *masks* /mɑːsks/, *lamps* /læmps/, *desks* /desks/, *clocks* /klɒks/.
 
-**En resumen:** *a* + sonido consonante, *an* + sonido vocal, *some* para plurales, y algunas cosas siempre en plural.
+### 5. *a* o *an* delante de un adjetivo
+
+El artículo depende del **sonido** de la palabra que va **justo detrás**, aunque sea un adjetivo:
+
+| ***a*** + sonido consonante | ***an*** + sonido vocal |
+| --- | --- |
+| *a **big** elephant* | *an **elephant*** |
+| *a **beautiful** cat* | *an **ugly** cat* |
+| *a ring* | *an **expensive** ring* |
+| *a car* | *an **empty** car* |
+
+En plural, sin artículo o con ***some***: *(some) clean hands*, nunca <s>*a clean hands*</s>.
+
+**En resumen:** *a* + sonido consonante, *an* + sonido vocal (también si delante del nombre hay un adjetivo: *an ugly cat*), *some* para plurales, y algunas cosas siempre en plural.
