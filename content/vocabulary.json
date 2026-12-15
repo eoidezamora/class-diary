@@ -82,6 +82,11 @@
         8,
         "País o nacionalidad",
         "pais-o-nacionalidad"
+      ],
+      [
+        19,
+        "Welcome to Türkiye!",
+        "welcome-to-turkiye"
       ]
     ],
     "quizlet": [
@@ -250,6 +255,11 @@
         18,
         "Colours: light, dark, deep",
         "colours"
+      ],
+      [
+        19,
+        "high / low, tall / short, long / short",
+        "high-o-tall"
       ]
     ]
   },

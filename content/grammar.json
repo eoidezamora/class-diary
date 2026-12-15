@@ -188,6 +188,11 @@
         18,
         "Adjetivo + nombre: yellow taxis",
         "made-in-the-usa"
+      ],
+      [
+        19,
+        "High o tall? Long o short?",
+        "high-o-tall"
       ]
     ]
   },
@@ -262,6 +267,11 @@
         18,
         "a dirty dog, happy dogs, cold water",
         "a-an-some"
+      ],
+      [
+        19,
+        "a big elephant, an ugly cat",
+        "a-o-an"
       ]
     ]
   },
@@ -300,6 +310,11 @@
         18,
         "What's his / her real name?",
         "real-names"
+      ],
+      [
+        19,
+        "Ana's and Luis's cars: dos dueños",
+        "ana-s-and-luis-s-cars"
       ]
     ],
     "interactive": [

@@ -120,6 +120,14 @@
         "url": "https://claude.ai/artifact/9A4GCHTE4mHpaJNWkbuN3E",
         "padlet": null,
         "ready": true
+      },
+      {
+        "code": "U1-PR",
+        "title": "Say it! Pronunciación",
+        "desc": "Todos los sonidos del curso con audio británico.",
+        "url": "https://claude.ai/artifact/HbxJkndhm7bNhkDnhUfXWv",
+        "padlet": null,
+        "ready": true
       }
     ]
   },
@@ -149,7 +157,7 @@
         "desc": "Adjetivos y sus contrarios con audio; very, really, quite.",
         "url": "https://claude.ai/artifact/SoRfPc4aGPuuDu5i2hztsj",
         "padlet": "https://padlet.com/eoidezamora/microwriting-very-really-quite-opposites-a2-2026-27-s0269ba8biag4tq3u88l",
-        "ready": false
+        "ready": true
       },
       {
         "code": "U2-04",
@@ -157,30 +165,6 @@
         "desc": "Comparaciones con as… as y like.",
         "url": "https://claude.ai/artifact/DxoTuXxRZkbvmq7X3ocuT6",
         "padlet": "https://padlet.com/eoidezamora/microwriting-as-slow-as-a-snail-similes-a2-2026-27-s0269bas47v8b625qr9g",
-        "ready": false
-      },
-      {
-        "code": "U2-06",
-        "title": "What were they wearing?",
-        "desc": "Ropa con audio, was / were + -ing, there was / were, some / any.",
-        "url": "https://claude.ai/artifact/LQ8YC4zuxconjwpLN31V9j",
-        "padlet": null,
-        "ready": false
-      },
-      {
-        "code": "U2-07",
-        "title": "Present continuous: uses",
-        "desc": "Ahora, estos días, cambios, quejas con always, planes y describir imágenes.",
-        "url": "https://claude.ai/artifact/1wCMvo5EDz1U7eUZpC12HY",
-        "padlet": null,
-        "ready": false
-      },
-      {
-        "code": "U2-08",
-        "title": "Past continuous: uses",
-        "desc": "Was / were + -ing en contraste con el presente y un juego de coartadas.",
-        "url": "https://claude.ai/artifact/HdjSjvQKu4uL8e72qusbVJ",
-        "padlet": null,
         "ready": false
       },
       {
@@ -208,9 +192,33 @@
         "ready": false
       },
       {
+        "code": "U2-06",
+        "title": "What were they wearing?",
+        "desc": "La ropa con audio y el pasado continuo.",
+        "url": "https://claude.ai/artifact/LQ8YC4zuxconjwpLN31V9j",
+        "padlet": null,
+        "ready": false
+      },
+      {
+        "code": "U2-07",
+        "title": "Present continuous: uses",
+        "desc": "Seis usos del presente continuo, con audio.",
+        "url": "https://claude.ai/artifact/1wCMvo5EDz1U7eUZpC12HY",
+        "padlet": null,
+        "ready": false
+      },
+      {
+        "code": "U2-08",
+        "title": "Past continuous: uses",
+        "desc": "El pasado continuo, while y el juego de coartadas.",
+        "url": "https://claude.ai/artifact/HdjSjvQKu4uL8e72qusbVJ",
+        "padlet": null,
+        "ready": false
+      },
+      {
         "code": "U2-P3",
         "title": "PyCE · A photo that tells a story",
-        "desc": "Cuenta un momento importante a partir de una foto.",
+        "desc": "Describe una foto de un momento importante.",
         "url": "https://claude.ai/artifact/LU3fKq7SPKUXZ1dYLk6zMS",
         "padlet": "https://padlet.com/eoidezamora/pyce-a-photo-that-tells-a-story-a2-2026-27-s0269ckifz3dqxcfzqhq",
         "ready": false
@@ -218,7 +226,7 @@
       {
         "code": "U2-P4",
         "title": "PyCE · Who do you take after?",
-        "desc": "Compárate con alguien de tu familia: taller than, as… as.",
+        "desc": "Compárate con alguien de tu familia.",
         "url": "https://claude.ai/artifact/M8gfgRDFJF6kgbMWwCUYGi",
         "padlet": "https://padlet.com/eoidezamora/pyce-who-do-you-take-after-family-likeness-a2-2026-27-s0269cvth73stsi8usa7",
         "ready": false
@@ -321,6 +329,22 @@
         "desc": "Escribe una leyenda de tu ciudad.",
         "url": "https://claude.ai/artifact/6ZStJQf8KTdNFGGkgkfeEk",
         "padlet": "https://padlet.com/eoidezamora/microwriting-a-legend-from-my-town-a2-2026-27-s0261lbsh61f98d89uhl",
+        "ready": false
+      },
+      {
+        "code": "S19",
+        "title": "Welcome to Türkiye!",
+        "desc": "Repaso de la visita: capital, mares, vecinos, monumentos y comida.",
+        "url": "https://claude.ai/artifact/PRvFG7qJut3pvckTH3L5b6",
+        "padlet": null,
+        "ready": true
+      },
+      {
+        "code": "C-12",
+        "title": "Christmas cards & Wish Swap",
+        "desc": "Escribe una tarjeta navideña a un compañero.",
+        "url": "https://padlet.com/eoidezamora/microwriting-christmas-cards-wish-swap-a2-2026-27-s0269e6egtn0edok6vbi",
+        "padlet": null,
         "ready": false
       }
     ]

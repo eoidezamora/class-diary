@@ -162,15 +162,28 @@ for _c in COLLECTIONS:
 NOTIONS = COLLECTIONS[0]["items"]
 
 
+_SAY = json.loads((CONTENT / "sayit.json").read_text(encoding="utf-8")) if (CONTENT / "sayit.json").exists() else {"url": "", "sounds": []}
+
+
+def sayit_html(num):
+    snds = [x for x in _SAY["sounds"] if int(num) in x["sessions"]]
+    if not snds:
+        return ""
+    links = "".join(
+        f'<a href="{_SAY["url"]}#{x["id"]}" target="_blank" rel="noopener">🔊 {html.escape(x["label"])}</a>' for x in snds
+    )
+    return f'<div class="mats say-it"><span>Say it! · pronunciación de la sesión</span>{links}</div>'
+
+
 def session_card(s):
     used = [m for m in MATERIALS if int(s["num"]) in m["sessions"]]
-    mats = ""
+    mats = sayit_html(s["num"])
     if used:
         links = "".join(
             f'<a href="{m["file"]}" target="_blank" rel="noopener"><b>{m["code"]}</b> {html.escape(m["title"])}</a>'
             for m in used
         )
-        mats = f'<div class="mats"><span>Materiales de la sesión</span>{links}</div>'
+        mats += f'<div class="mats"><span>Materiales de la sesión</span>{links}</div>'
     for c in COLLECTIONS:
         nots = [n for n in c["items"] if any(int(s["num"]) == r[0] for r in n["refs"])]
         if nots:
@@ -371,6 +384,7 @@ def page(title, months, current, main):
     <a href="index.html" class="brand"><img src="assets/logo-eoi.png" alt="EOI de Zamora"><span><b>Class Diary</b><small>Básico A2 · {YEAR}</small></span></a>
   </div>
   <div class="wrap">{nav(months, current)}</div>
+  <div class="wrap"><a class="sayit-pin" href="{_SAY["url"]}" target="_blank" rel="noopener"><b>🔊 Say it!</b> Pronunciación A2: todos los sonidos del curso con audio británico. Se amplía con cada sesión.</a></div>
 </header>
 <main class="wrap">
 {main}

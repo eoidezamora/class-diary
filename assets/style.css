@@ -250,3 +250,9 @@ th, td { border: 1px solid var(--line); padding: 7px 10px; vertical-align: top; 
 .saynote { font-size: .85rem; color: var(--muted); margin: 4px 0 10px; }
 .ico { display: inline-block; width: 1.5em; text-align: center; font-size: 1.15rem; }
 .flag { vertical-align: -2px; margin-right: 6px; border-radius: 2px; box-shadow: 0 0 0 1px var(--line); }
+
+/* Say it! fijado y enlaces por sesión */
+.sayit-pin { display: block; margin: 0 0 10px; padding: 8px 14px; border-radius: 10px; background: #e3f2fb; color: #00527a; text-decoration: none; font-size: .95rem; border: 1px solid #b8dcf0; }
+.sayit-pin b { font-family: "Baloo 2", sans-serif; font-weight: 800; margin-right: 6px; color: #00699c; }
+.sayit-pin:hover { border-color: #0090d6; }
+.mats.say-it span { color: #00699c; }
