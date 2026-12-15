@@ -10,23 +10,42 @@ Las preposiciones son pequeñas pero cambian el significado de la frase, y casi 
 - ***next to*** = pegado, al lado: *Zamora is next to Portugal.*
 - ***near*** = cerca: *It's near Madrid.*
 - ***by*** = a orillas de: *Zamora is by the river Duero.*
+- ***between*** … ***and*** … = entre dos: *Türkiye is between Europe and Asia.* · *Zamora is between Salamanca and León.*
+
+¡Ojo! *near* va **sin** *of* (<s>*near of Zamora*</s>) y *next* necesita *to* (<s>*next the café*</s>). En la sesión 19, con Türkiye: *It's **next to** Greece.* · *It's **between** Europe and Asia.* · *Trabzon is **in** the north of Türkiye*, pero *the Black Sea is **to** the north of Türkiye* (el mar está fuera del país).
 
 ### 3. Dónde está un objeto: *in* u *on*
 
 - ***in*** = dentro de algo con volumen: *in my bag, in my pocket*.
 - ***on*** = apoyado, colgado o ensartado: *on the table, on the wall, on a key ring*.
+- ***under*** = debajo: *The cat is under the bed.*
 - ***at*** = el sitio como punto en el mapa, o donde pasa algo: *at the supermarket, at the cinema*; y sin *the*, ***at home, at work, at school, at university***. *in the supermarket* insiste en el interior.
 
-### 4. Tiempo: *in* u *on*
+### 4. Tiempo: *in*, *on* o *at*
 
 La preposición depende de lo concreta que sea la fecha:
 
-| ***in*** | ***on*** |
-| --- | --- |
-| años y meses: *in 1995, in May, in May 1995* | días y fechas concretas: *on Monday, on the 15th of April* |
+| ***in*** | ***on*** | ***at*** |
+| --- | --- | --- |
+| años, meses y estaciones: *in 1995, in May, in winter* | días y fechas concretas: *on Monday, on the 15th of April, on Christmas Day* | horas y momentos: *at 9 o'clock, at night, at Christmas* |
+| partes del día: *in the morning, in the evening* | un día + parte del día: *on Monday morning* | 🇬🇧 *at the weekend* (🇺🇸 *on the weekend*) |
+
+Sin preposición: *this morning, next week, last Monday, today, tomorrow*.
 
 Para decir una fecha completa: ***on the** 27th **of** November*.
 
 > *I was born <b>in</b> Zamora, <b>in</b> 1995, <b>on</b> the 15th of April.*
 
-**En resumen:** *in* para dentro, *at* para el sitio, *to* para hacia fuera, *by* para la orilla; y en el calendario, *in* para meses y años, *on* para días.
+### 5. La pirámide *in – on – at*
+
+Las tres sirven para el lugar y para el tiempo, de lo más grande a lo más exacto:
+
+| | Tiempo | Lugar |
+| --- | --- | --- |
+| ***in*** · lo más grande | *in 2026, in December, in the morning* | *in Spain, in Zamora, in the kitchen, in a car* |
+| ***on*** · un día, una superficie | *on Monday, on the 15th of December* | *on the table, on the second floor, on the bus* |
+| ***at*** · un punto exacto | *at 9 o'clock, at night, at the weekend* | *at home, at work, at the bus stop, at number 12* |
+
+Calles: 🇬🇧 *She lives **in** Oxford Street* · 🇺🇸 *on Fifth Avenue*; con número, ***at** 12 Oxford Street*.
+
+**En resumen:** *in* para dentro, *on* para encima, *under* para debajo, *at* para el sitio exacto, *to* para hacia fuera, *by* para la orilla, *near* sin *of* y *next to* con *to*; y en el calendario, *in* para meses, años y partes del día, *on* para días y fechas, *at* para horas, *at night* y *at the weekend*.
