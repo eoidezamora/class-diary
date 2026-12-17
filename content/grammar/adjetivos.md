@@ -19,4 +19,21 @@ En la práctica no usamos tantos: con dos o tres basta (*a small black leather b
 
 El material puede funcionar como adjetivo o ir detrás con ***made of***: *a plastic ruler* = *a ruler made of plastic*. Para preguntar: ***What's it made of?***
 
-**En resumen:** adjetivos delante, sin plural, y en orden: opinión, tamaño, forma, color, material.
+### 4. ¿Cuánto? *a bit, quite, very, really*
+
+Para graduar un adjetivo ponemos delante una palabra que dice cuánto:
+
+| nada | un poco | bastante | muy | muchísimo |
+| --- | --- | --- | --- | --- |
+| *not* + adjetivo + ***at all*** | ***a little · a bit*** | ***quite*** /kwaɪt/ | ***very · really*** | ***extremely*** |
+| *It isn't hot at all.* | *It's a bit cold.* | *It's quite tall.* | *It's really old.* | *It's extremely expensive.* |
+
+- *a bit* y *a little* van mejor con cosas negativas (*a bit small, a bit dangerous*); para algo positivo, *quite* (*quite nice*).
+- ***too*** = demasiado, un problema: *too hot* no es *very hot*.
+- ***quite*** /kwaɪt/ (bastante) no es ***quiet*** /ˈkwaɪət/ (tranquilo).
+
+### 5. Adjetivos extremos: *absolutely*
+
+Algunos adjetivos ya significan «muy…»: ***exhausted*** (= *very tired*), ***filthy*** (= *very dirty*), ***fantastic***, ***freezing***, ***boiling***, ***huge***, ***tiny***. Con ellos no va *very*, sino ***absolutely*** o ***really***: *I'm absolutely exhausted*, nunca <s>*very exhausted*</s>. *beautiful* admite las dos: *very beautiful* y *absolutely beautiful*. Y una expresión fija: ***filthy rich*** (forrado).
+
+**En resumen:** adjetivos delante, sin plural, y en orden: opinión, tamaño, forma, color, material. Para graduarlos, *a bit, quite, very, really, extremely*; con los extremos, *absolutely*.

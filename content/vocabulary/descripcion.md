@@ -20,6 +20,17 @@
 | <span class="ico">🏔️</span> *high* · *low* | /haɪ/ · /ləʊ/ | alto · bajo (altura) |
 | <span class="ico">🦒</span> *tall* · *short* | /tɔːl/ · /ʃɔːt/ | alto · bajo (personas, edificios) |
 
+### Adjetivos extremos
+
+| Inglés | Pronunciación (RP) | Español |
+| --- | --- | --- |
+| <span class="ico">😴</span> *exhausted* | /ɪɡˈzɔːstɪd/ | agotado (= *very tired*) |
+| <span class="ico">🦠</span> *filthy* · *filthy rich* | /ˈfɪlθi/ · /ˈfɪlθi rɪtʃ/ | mugriento (= *very dirty*) · forrado |
+| <span class="ico">🤩</span> *fantastic* · *amazing* | /fænˈtæstɪk/ · /əˈmeɪzɪŋ/ | fantástico · increíble |
+| <span class="ico">🐘</span> *huge* · *tiny* | /hjuːdʒ/ · /ˈtaɪni/ | enorme · diminuto |
+| <span class="ico">👥</span> *crowded* | /ˈkraʊdɪd/ | abarrotado, lleno de gente |
+| <span class="ico">💯</span> *absolutely* · *extremely* | /ˈæbsəluːtli/ · /ɪkˈstriːmli/ | totalmente · muchísimo |
+
 ### Forma
 
 | Inglés | Pronunciación (RP) | Español |

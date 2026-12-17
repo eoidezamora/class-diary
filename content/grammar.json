@@ -172,7 +172,7 @@
     "id": "adjetivos",
     "title": "Los adjetivos y su orden",
     "en": "Adjectives and adjective order",
-    "desc": "Opinión, tamaño, forma, color, material + nombre: a beautiful big oval grey leather bag.",
+    "desc": "Delante del nombre, sin plural, en orden; a bit, quite, very, really; extremos con absolutely.",
     "refs": [
       [
         15,
@@ -193,6 +193,16 @@
         19,
         "High o tall? Long o short?",
         "high-o-tall"
+      ],
+      [
+        20,
+        "a bit, quite, very, really",
+        "cuanto"
+      ],
+      [
+        20,
+        "Adjetivos extremos: absolutely",
+        "adjetivos-extremos"
       ]
     ]
   },
@@ -272,6 +282,11 @@
         19,
         "a big elephant, an ugly cat",
         "a-o-an"
+      ],
+      [
+        20,
+        "an absolutely fantastic…",
+        "cuanto"
       ]
     ]
   },
