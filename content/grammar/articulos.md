@@ -34,4 +34,6 @@ El artículo depende del **sonido** de la palabra que va **justo detrás**, aunq
 
 En plural, sin artículo o con ***some***: *(some) clean hands*, nunca <s>*a clean hands*</s>.
 
+Lo mismo si delante va una palabra como *absolutely* o *really*: ***an** absolutely fantastic painting*, ***a** really famous painting*.
+
 **En resumen:** *a* + sonido consonante, *an* + sonido vocal (también si delante del nombre hay un adjetivo: *an ugly cat*), *some* para plurales, y algunas cosas siempre en plural.
