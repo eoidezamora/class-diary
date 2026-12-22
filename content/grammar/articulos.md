@@ -36,4 +36,24 @@ En plural, sin artículo o con ***some***: *(some) clean hands*, nunca <s>*a cle
 
 Lo mismo si delante va una palabra como *absolutely* o *really*: ***an** absolutely fantastic painting*, ***a** really famous painting*.
 
-**En resumen:** *a* + sonido consonante, *an* + sonido vocal (también si delante del nombre hay un adjetivo: *an ugly cat*), *some* para plurales, y algunas cosas siempre en plural.
+### 6. Cómo se forma el plural
+
+| Cuándo | Qué hacemos | Ejemplos |
+| --- | --- | --- |
+| casi siempre | **+ s** | *cats, toys, keys* |
+| después de *-s, -ss, -sh, -ch, -x* | **+ es** | *buses, watches, boxes* |
+| consonante + *y* | ***y* → ies** | *city → cities, baby → babies* |
+| muchas en *-f, -fe* | **→ ves** | *knife → knives, wife → wives* |
+| algunas en *-o* | **+ es** | *potatoes, tomatoes* (pero *photos, pianos*) |
+
+**Irregulares:** *man → **men**, woman → **women*** /ˈwɪmɪn/*, child → **children**, person → **people**, foot → **feet**, tooth → **teeth**, mouse → **mice**, goose → **geese***. No cambian ***sheep*** ni ***fish***. Como ya son plurales, no añadimos *-s*: no <s>*childrens*</s>.
+
+### 7. La *-s* suena de tres maneras
+
+| /s/ | /z/ | /ɪz/, una sílaba más |
+| --- | --- | --- |
+| tras sonido sordo: *cats, books, lamps* | tras vocal o sonido sonoro: *dogs, keys, pens* | tras /s, z, ʃ, tʃ, dʒ/: *buses, watches, oranges* |
+
+Para practicar, con audio: [One or More?](https://claude.ai/artifact/19yvJonZsd6wU3YrtBBZvT).
+
+**En resumen:** *a* + sonido consonante, *an* + sonido vocal (también si delante del nombre hay un adjetivo: *an ugly cat*), *some* para plurales, y algunas cosas siempre en plural. El plural normal lleva *-s* o *-es*, y unos pocos son irregulares (*men, women, children, people*).

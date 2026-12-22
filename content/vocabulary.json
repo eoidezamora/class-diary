@@ -327,9 +327,9 @@
   },
   {
     "id": "fiestas",
-    "title": "Fiestas: Halloween y Bonfire Night",
+    "title": "Fiestas: Halloween, Bonfire Night y Navidad",
     "en": "Festivals",
-    "desc": "Halloween, All Saints' Day, Eve, trick or treat, Guy Fawkes' Night.",
+    "desc": "Halloween, Guy Fawkes' Night, Christmas, Boxing Day, Hogmanay.",
     "refs": [
       [
         7,
@@ -340,6 +340,16 @@
         9,
         "Bonfire Night",
         "que-hicimos"
+      ],
+      [
+        21,
+        "Christmas in Britain",
+        "christmas-in-britain"
+      ],
+      [
+        21,
+        "Hogmanay",
+        "hogmanay"
       ]
     ],
     "quizlet": [
